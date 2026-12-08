@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+models/
+dataset/
+test_images/
+embeddings.npz
+attendance.csv
